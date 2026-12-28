@@ -1,0 +1,266 @@
+{
+  "info": {
+    "name": "TP Kafka - Spring Boot",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081"
+    }
+  ],
+  "item": [
+    {
+      "name": "Commande 1 - PC Portable",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"1\",\n  \"produit\": \"PC Portable\",\n  \"quantite\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/commandes",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "commandes"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Commande envoyée\", function () { pm.expect(pm.response.text()).to.include(\"Commande envoyée\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Commande 2 - Écran",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"2\",\n  \"produit\": \"Écran\",\n  \"quantite\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/commandes",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "commandes"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Commande envoyée\", function () { pm.expect(pm.response.text()).to.include(\"Commande envoyée\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Commande 3 - Clavier",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"3\",\n  \"produit\": \"Clavier\",\n  \"quantite\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/commandes",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "commandes"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Commande envoyée\", function () { pm.expect(pm.response.text()).to.include(\"Commande envoyée\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Commande 4 - Souris",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"4\",\n  \"produit\": \"Souris\",\n  \"quantite\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/commandes",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "commandes"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Commande envoyée\", function () { pm.expect(pm.response.text()).to.include(\"Commande envoyée\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Commande 5 - Casque",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"5\",\n  \"produit\": \"Casque\",\n  \"quantite\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/commandes",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "commandes"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Commande envoyée\", function () { pm.expect(pm.response.text()).to.include(\"Commande envoyée\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Commande 6 - Imprimante",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"6\",\n  \"produit\": \"Imprimante\",\n  \"quantite\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/commandes",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "commandes"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Commande envoyée\", function () { pm.expect(pm.response.text()).to.include(\"Commande envoyée\"); });"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
